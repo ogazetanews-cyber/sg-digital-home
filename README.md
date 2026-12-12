@@ -2,7 +2,7 @@
 
 **O preço não é problema — somos a solução da sua presença digital.**
 
-A SG Digital Home cria **sites e blogs profissionais** para empresas e profissionais que precisam ser encontrados, passar confiança e vender melhor na internet.
+A SG Digital Home cria **sites e blogs profissionais** para empresas e profissionais que precisam ser encontrados, passar confiança e vender melhor na internet. Atendimento online para clientes no Brasil e no mundo.
 
 ## 🚀 O que fazemos
 
